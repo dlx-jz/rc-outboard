@@ -1,3 +1,4 @@
+successfully downloaded text file (SHA: d58a1236d94ed3eb63fb3e0c3a0a499c54f8952a)
 # RC Outboard
 
 [![Release](https://img.shields.io/github/v/release/dlx-jz/rc-outboard?include_prereleases)](https://github.com/dlx-jz/rc-outboard/releases) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
@@ -46,6 +47,10 @@ This is an early design and pull requests are welcome. Most useful right now:
 - Mounting plates for other boats
 
 Start with the [open issues](https://github.com/dlx-jz/rc-outboard/issues) or read [CONTRIBUTING.md](CONTRIBUTING.md). A star helps others find the project.
+
+## Support
+
+MIT licensed and free to use — no paywalls or sponsor-only parts. If this project helps you, [sponsor dlx-jz](https://github.com/sponsors/dlx-jz) to help cover filament, test hardware and maintenance time (when the Sponsor button is active). A star or a build report helps too.
 
 ## Licence
 

@@ -1,0 +1,35 @@
+# Contributing to RC Outboard
+
+Pull requests, test reports and corrections are all welcome. You don't need to write code: one measurement or one photo of a printed part is useful.
+
+## Most useful right now
+
+- Belt tests at speed: how long it lasts and how hot it gets
+- Print and assembly reports, even for one leg half
+- Better ways to keep water out of the leg
+- Mounting plates for other boats
+
+## Send a change
+
+1. Pick an [open issue](https://github.com/dlx-jz/rc-outboard/issues), or open one for bigger ideas so we can agree on the approach.
+2. Fork the repo and make a branch.
+3. Change the scripts in `cad/`, then rebuild:
+
+```
+cd cad
+pip install -r requirements.txt
+python build.py
+```
+
+`check.py`, `check2.py`, `export.py` and the on-boat picture also need the hull model. Build [rc-speedboat](https://github.com/dlx-jz/rc-speedboat) first, then put its `mesh.pkl` in a folder called `speedboat` next to `cad`.
+
+4. Open a pull request. Say what you changed and how you checked it.
+
+Small, single-purpose pull requests are easiest to accept.
+
+## Ground rules
+
+- Sizes are in millimetres.
+- Say clearly what is measured, estimated or untested.
+- Don't add files whose licence doesn't allow it, such as makers' own CAD models.
+- Contributions are shared under this repo's MIT licence.

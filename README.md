@@ -5,7 +5,9 @@ successfully downloaded text file (SHA: d58a1236d94ed3eb63fb3e0c3a0a499c54f8952a
 
 A 3D-printable, belt-drive outboard motor for radio-controlled boats. The motor lies under the cowl and turns the propeller shaft through a toothed belt, so there are no gears to line up. It was drawn to fit the [RC Speedboat](https://github.com/dlx-jz/rc-speedboat).
 
-![Outboard](docs/view-outboard.png)
+[![The outboard turning through 360 degrees](docs/media/spin-360.gif)](docs/media/spin-360.mp4)
+
+<sub>Computer render, full 360° turn. [Watch in HD](docs/media/spin-360.mp4)</sub>
 
 > **Concept only.** Fit and steering clearance are checked on the computer. Nothing has been sliced, printed or run yet. Weights are estimates.
 
@@ -20,9 +22,29 @@ A 3D-printable, belt-drive outboard motor for radio-controlled boats. The motor 
 | Propeller | 36 to 40 mm |
 | Filament | 180 g grey PETG, 130 g copper PETG |
 
-![Inside](docs/view-inside.png)
-![On the speedboat](docs/view-on-boat.png)
-![Exploded view](docs/view-exploded.png)
+## See it come apart
+
+[![The outboard coming apart and going back together](docs/media/take-apart.gif)](docs/media/take-apart.mp4)
+
+<sub>Every part, and where it goes. [Watch in HD](docs/media/take-apart.mp4)</sub>
+
+## Gallery
+
+| Assembled | Inside: motor, belt and shaft |
+|---|---|
+| ![Assembled](docs/media/assembled.png) | ![Inside: motor, belt and shaft](docs/media/inside.png) |
+
+| Propeller and lower leg | On the RC Speedboat |
+|---|---|
+| ![Propeller and lower leg](docs/media/propeller.png) | ![On the RC Speedboat](docs/media/on-boat.png) |
+
+| Section | From the front | From below |
+|---|---|---|
+| ![Section](docs/view-section.png) | ![From the front](docs/view-front.png) | ![From below](docs/view-below.png) |
+
+[![The outboard mounted on the RC Speedboat, turning through 360 degrees](docs/media/on-boat-360.gif)](docs/media/on-boat-360.mp4)
+
+<sub>Mounted on the [RC Speedboat](https://github.com/dlx-jz/rc-speedboat). [Watch in HD](docs/media/on-boat-360.mp4)</sub>
 
 ## What's here
 

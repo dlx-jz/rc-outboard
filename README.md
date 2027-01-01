@@ -1,4 +1,3 @@
-successfully downloaded text file (SHA: d58a1236d94ed3eb63fb3e0c3a0a499c54f8952a)
 # RC Outboard
 
 [![Release](https://img.shields.io/github/v/release/dlx-jz/rc-outboard?include_prereleases)](https://github.com/dlx-jz/rc-outboard/releases) [![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](CONTRIBUTING.md)
@@ -53,28 +52,9 @@ A 3D-printable, belt-drive outboard motor for radio-controlled boats. The motor 
 - `models/rc-outboard-rev-A.step`: editable model. Parts named `BUY_` are stand-ins for bought hardware.
 - `cad/`: the Python (CadQuery) scripts
 
-## Bambu Lab X1 Carbon optimization
+## Bigger printers
 
-> **New:** Revision B design for 420 x 420 mm build plate
-
-The X1 Carbon allows printing the **cowl and lower leg as single pieces**, eliminating split lines and improving water resistance. The design also incorporates better belt tensioning and cooling.
-
-| Metric | Rev A (220mm) | Rev B (X1 Carbon) |
-|---|---|---|
-| Main pieces | 7 | 5 |
-| Estimated print time | ~40 hrs | ~32 hrs |
-| Filament savings | baseline | ~15% |
-| Structural strength | baseline | +20-25% |
-| Water resistance | moderate | improved (fewer seams) |
-
-**Key changes:**
-- Single-piece cowl (228mm height fits on 420mm bed)
-- Single-piece lower leg with integrated skeg
-- Reinforced belt housing
-- ASA material for better water resistance
-- Improved cooling vents for motor
-
-**Files:** See [x1-carbon-optimization/rc-boats/rc-outboard](https://github.com/dlx-jz/x1-carbon-optimization/tree/main/rc-boats/rc-outboard) for Rev B CAD scripts and STL files.
+Use the standard files on a Bambu Lab X2D or any other larger printer. Every part already fits, and the leg has to stay in two halves so the belt, pulley and bearings can go in.
 
 ## Before you build
 

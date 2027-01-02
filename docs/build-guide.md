@@ -32,7 +32,7 @@ With this outboard I estimate the boat at 3.1 kg. The cockpit floor sits about 7
 |---|---|---|
 | 1 | 540-size brushed motor rated for 12 V, or a 3650 brushless motor | 36 mm body, two M3 holes 25 mm apart, up to 60 mm long. A cooling jacket up to 44 mm across fits. |
 | 1 | HTD 3M belt, 357 mm loop, 6 or 9 mm wide (357-3M-06 or 357-3M-09) | 354 or 360 mm also fits the slots |
-| 2 | HTD 3M pulley, 15 teeth, for the same belt width | One with a 4 mm hole for the propeller shaft. One to match the motor: 3.175 mm for most 540s, usually 5 mm for 3650s. Up to 17.5 mm across and about 17 mm long. |
+| 2 | HTD 3M pulley, 15 teeth, for the same belt width | One with a 4 mm hole for the propeller shaft. One to match the motor: 3.175 mm for most 540s, 3.175 mm or 5 mm for 3650s, so measure the motor shaft first. Up to 17.5 mm across and about 17 mm long. |
 | 3 | 624-2RS sealed bearing, 4 x 13 x 5 mm | Stainless lasts longer |
 | 1 | 4 mm stainless propeller shaft with M4 thread | 76 mm or more, cut to length |
 | 1 | 4 mm drive dog and 36 to 40 mm propeller, 4 mm hole | Bought propeller, not printed |
